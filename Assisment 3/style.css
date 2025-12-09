@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Orbitron:wght@400..900&display=swap');
+
+* {
+    font-family: "Inter", "Inter fallback";
+    font-optical-sizing: auto;
+}
+
+.grey {
+    color: rgb(194, 194, 194);
+}
+
+.bg-d-blue {
+    background-color: #000f30;
+}
+
+.bg-d-blue2 {
+    background-color: #081738;
+}
+
+a {
+    color: white;
+}
+
+.s-grey {
+    color: #668199;
+}
+
+.dot {
+    background-color: #3cd278;
+}
+
+.fs-10 {
+    font-size: 3rem;
+}
+
+.owl-dots {
+    opacity: 0;
+}
+
+.img-hover :hover {
+    transform: scale(1.2);
+    transition: all;
+    transition-duration: 300ms;
+}
+
+.shadow1 {
+    box-shadow: 0px 20px 40px rgba(0, 102, 255, 0.07);
+}
+
+.form-control::placeholder {
+    color: rgba(255, 255, 255, 0.55) !important;
+}

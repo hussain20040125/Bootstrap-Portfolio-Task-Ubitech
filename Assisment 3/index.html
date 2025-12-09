@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Venus</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://use.hugeicons.com/font/icons.css" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+</head>
+
+<body class=" position-relative overflow-x-hidden">
+
+    <nav class="navbar navbar-expand-lg  fixed-top py-4 bg-d-blue">
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="https://themewagon.github.io/venus-nextjs/images/logo/logo-white.svg" height="32">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-2">
+
+                    <li class="nav-item">
+                        <a class="nav-link text-primary fw-semibold" href="#">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#">Services</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#">Portfolio</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link toggle text-white" href="#" data-bs-toggle="dropdown">Blog <i
+                                class="hgi hgi-stroke hgi-arrow-down-01"></i></a>
+                        <ul class="dropdown-menu bg-d-blue shadow1 text-white" data-aos="fade-up"
+                            data-aos-duration="500">
+                            <li><a class="dropdown-item text-white" href="#">Blog List</a></li>
+                            <li><a class="dropdown-item text-white" href="#">Blog Single</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#">Contact</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#">Documentation</a>
+                    </li>
+
+                </ul>
+
+                <div class="d-flex align-items-center gap-3">
+
+                    <i class="bi bi-brightness-high text-white fs-4" onclick="mode()"></i>
+
+                    <a href="#" class="btn btn-outline-primary px-3 py-2 text-center">Sign In</a>
+
+                    <a href="#" class="btn btn-primary px-3 py-2 text-center">Sign Up</a>
+
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+
+
+    <!-- Hero section -->
+    <section class="py-5 bg-d-blue mt-5">
+        <div class="container py-5 mt-3">
+            <div class="row align-items-center">
+
+                <!-- left side -->
+                <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="d-flex align-items-center mb-2">
+                        <span class="dot rounded-circle me-2"
+                            style="width:10px; height:10px; display:inline-block"></span>
+                        <small class="s-grey fs-6">build everything</small>
+                    </div>
+
+                    <h1 class="fw-bold display-5 text-white">Unveiling My<br>Professional Odyssey:<br>Portfolio
+                        Highlights</h1>
+
+                    <p class="mt-3 fs-5 fw-bold grey">A brief introduction about myself and my professional objectives.
+                    </p>
+
+                    <div class="d-flex gap-3 mt-4">
+                        <a class="btn btn-primary btn-lg" href="#">Get Started</a>
+                    </div>
+
+                    <div class="d-flex align-items-center mt-5 gap-3">
+                        <img src="./img/circle-img.png" class="" width="100">
+
+                        <small class="s-grey">Need help? <a href="#" class="text-decoration-none text-primary">Contact
+                                our
+                                experts</a><br>
+                            Tell us about your project</small>
+
+                    </div>
+                </div>
+
+                <!--right side -->
+                <div class="col-lg-6 text-center">
+                    <img src="https://themewagon.github.io/venus-nextjs/images/hero/hero-image.png"
+                        class="img-fluid rounded" alt="Hero Image">
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <section class="py-5 bg-d-blue2 text-white">
+        <div class="container py-5">
+
+            <!-- tabs -->
+            <div class="row text-center mb-5 pb-5">
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-duration="700">
+                    <img src="https://themewagon.github.io/venus-nextjs/images/counter/star.svg" alt="">
+                    <h2 class="fw-bold fs-10">4.86</h2>
+                    <small class="s-grey fs-6 fw-semibold">Out of 5 stars from 3896 reviews on <br> Google
+                        platform</small>
+                </div>
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-duration="1400">
+                    <img src="https://themewagon.github.io/venus-nextjs/images/counter/admin.svg" alt="">
+                    <h2 class="fw-bold fs-10">364</h2>
+                    <small class="s-grey fs-6 fw-semibold">Client testimonials received in the <br> year 2021</small>
+                </div>
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-duration="2100">
+                    <img src="https://themewagon.github.io/venus-nextjs/images/counter/bag.svg" alt="">
+                    <h2 class="fw-bold fs-10">45M+</h2>
+                    <small class="s-grey fs-6 fw-semibold">Revenue generated through new <br> projects &
+                        marketing</small>
+                </div>
+            </div>
+
+            <div class="row align-items-center pt-5">
+
+                <!-- img -->
+                <div class="col-lg-6 text-center mb-4 mb-lg-0">
+                    <img src="https://themewagon.github.io/venus-nextjs/images/work-progress/progress-work.png"
+                        class="img-fluid" alt="Phone Image">
+                </div>
+
+                <!-- right side progress bar -->
+                <div class="col-lg-6" data-aos="fade-left" data-aos-duration="1000">
+                    <div class="d-flex align-items-center mb-5">
+                        <span class="dot rounded-circle me-2"
+                            style="width:14px; height:14px; display:inline-block"></span>
+                        <small class=" fs-6 s-grey">build everything</small>
+                    </div>
+
+                    <h2 class="fw-bold mb-5 fs-1 mt-5">Build amazing websites and landing pages with ease</h2>
+
+                    <p class="grey">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                        incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida.</p>
+
+                    <div class="mt-4 d-flex flex-column gap-2 ">
+                        <div class="d-flex justify-content-between">
+
+                            <small class="s-grey mt-3 fs-7">UX Research and Testing</small> <small
+                                class="s-grey mt-3 fs-7">95%</small>
+                        </div>
+                        <div class="progress mb-3 " style="height: 4px; background-color: #143370;">
+                            <div class="progress-bar" role="progressbar" style="width:95% "></div>
+                        </div>
+
+                        <div class="d-flex justify-content-between">
+
+                            <small class="s-grey mt-3 fs-7">Product Management</small> <small
+                                class="s-grey mt-3 fs-7">84%</small>
+                        </div>
+                        <div class="progress mb-3" style="height: 4px; background-color: #143370;">
+                            <div class="progress-bar" role="progressbar" style="width:84%"></div>
+                        </div>
+
+                        <div class="d-flex justify-content-between">
+
+                            <small class="s-grey mt-3 fs-7">UI & Visual Design</small> <small
+                                class="s-grey mt-3 fs-7">90%</small>
+                        </div>
+                        <div class="progress mb-3" style="height: 4px; background-color: #143370;">
+                            <div class="progress-bar" role="progressbar" style="width:90%"></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <section class="py-5 bg-d-blue text-white">
+        <div class="container py-5 text-center">
+
+
+            <div class="d-flex justify-content-center align-items-center mb-2" data-aos="fade-up"
+                data-aos-duration="1000">
+                <span class="dot rounded-circle me-2" style="width:11px; height:11px; display:inline-block"></span>
+                <small class="s-grey fs-6">our services</small>
+            </div>
+            <h2 class="fw-bold mb-5 mx-5 px-5 mt-4 fs-1" data-aos="fade-up" data-aos-duration="1000">Services
+                specifically designed to meet your business needs</h2>
+
+
+            <div class="row g-4 mt-4">
+
+                <div class="col-lg-4" data-aos="fade-up" data-aos-duration="500">
+                    <div class="py-5 px-4 bg-secondary bg-opacity-10 rounded-2 h-100">
+                        <div class="mb-3 p-3">
+                            <img src="https://themewagon.github.io/venus-nextjs/images/services/ux-design-product_1.svg"
+                                width="40" alt="icon">
+                        </div>
+                        <h4 class="fw-bold p-3 mx-3">UX & Product<br>Design</h4>
+                        <p class="mb-5 mt-3 px-1 fs-6 s-grey">Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+                            sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                        <a href="#"
+                            class="text-primary text-decoration-none fw-semibold d-flex justify-content-center gap-2 align-items-center">Get
+                            Started <i class="hgi hgi-stroke hgi-arrow-right-01"></i> </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4" data-aos="fade-up" data-aos-duration="1000">
+                    <div class="py-5 px-4 bg-secondary bg-opacity-10 rounded-2 h-100">
+                        <div class="mb-3 p-3">
+                            <img src="https://themewagon.github.io/venus-nextjs/images/services/perfomance-optimization.svg"
+                                width="40" alt="icon">
+                        </div>
+                        <h4 class="fw-bold p-3 mx-3">Performance<br>Optimization</h4>
+                        <p class="mb-5 mt-3 px-1 fs-6 s-grey">Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+                            sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                        <a href="#"
+                            class="text-primary text-decoration-none fw-semibold d-flex justify-content-center gap-2 align-items-center">Get
+                            Started <i class="hgi hgi-stroke hgi-arrow-right-01"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4" data-aos="fade-up" data-aos-duration="1500">
+                    <div class="py-5 px-4 bg-secondary bg-opacity-10 rounded-2 h-100">
+                        <div class="mb-3 p-3">
+                            <img src="https://themewagon.github.io/venus-nextjs/images/services/ux-design-product_2.svg"
+                                width="40" alt="icon">
+                        </div>
+                        <h4 class="fw-bold p-3 mx-3">UX & Products Design</h4>
+                        <p class="mb-5 mt-3 px-1 fs-6 s-grey">Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+                            sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                        <a href="#"
+                            class="text-primary text-decoration-none fw-semibold d-flex justify-content-center gap-2 align-items-center">Get
+                            Started <i class="hgi hgi-stroke hgi-arrow-right-01"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Carousel section -->
+    <section class="py-5 bg-d-blue2 text-white">
+        <div class="container py-5 text-center">
+
+            <div class="d-flex justify-content-center align-items-center mb-2" data-aos="fade-right"
+                data-aos-duration="1000">
+                <span class="dot rounded-circle me-2" style="width:11px; height:11px; display:inline-block"></span>
+                <small class=" fs-7 s-grey">Portfolio</small>
+            </div>
+            <div class="d-flex justify-content-center flex-column align-items-center pt-3">
+
+                <h2 class="fw-bold py-2" data-aos="fade-left" data-aos-duration="1000">Explore my portfolio showcase
+                </h2>
+                <p class=" mb-5 fs-6 s-grey align-items-center" style="width: 35%;">Dive into a curated collection of my
+                    finest work, showcasing expertise across various industries.</p>
+            </div>
+
+            <!-- Owl cursor  -->
+            <div id="portfolioCarousel" class="carousel slide" data-bs-ride="carousel">
+
+                <div class="owl-carousel owl-theme mt-1 px-3">
+
+                    <div class="owl text-start" role="button">
+                        <img class="item object-fit-cover mt-5 img-hover" height="350"
+                            src="https://themewagon.github.io/venus-nextjs/images/portfolio/roket-squred.png" alt="">
+                        <h4 class="fs-4 fw-bold mt-4">Apex Strategies</h4>
+                        <p class="fs-5 text-secondary">Designation</p>
+                    </div>
+
+                    <div class="owl text-start" role="button">
+                        <img class="item object-fit-cover img-hover" height="350"
+                            src="https://themewagon.github.io/venus-nextjs/images/portfolio/panda-logo.png" alt="">
+                        <h4 class="fs-4 fw-bold mt-4">Summit Partners</h4>
+                        <p class="fs-5 text-secondary">Designation</p>
+                    </div>
+
+                    <div class="owl text-start" role="button">
+                        <img class="item object-fit-cover mt-5 img-hover" height="350"
+                            src="https://themewagon.github.io/venus-nextjs/images/portfolio/humans.png" alt="">
+                        <h4 class="fs-4 fw-bold mt-4">Everyday Humans</h4>
+                        <p class="fs-5 text-secondary">Designation</p>
+                    </div>
+
+                    <div class="owl text-start" role="button">
+                        <img class="item object-fit-cover img-hover" height="350"
+                            src="https://themewagon.github.io/venus-nextjs/images/portfolio/cozycasa.png" alt="">
+                        <h4 class="fs-4 fw-bold mt-4">Cozycasa</h4>
+                        <p class="fs-5 text-secondary">Designation</p>
+                    </div>
+
+                    <div class="owl text-start" role="button">
+                        <img class="item object-fit-cover mt-5 img-hover" height="350"
+                            src="https://themewagon.github.io/venus-nextjs/images/portfolio/mars.png" alt="">
+                        <h4 class="fs-4 fw-bold mt-4">Mars</h4>
+                        <p class="fs-5 text-secondary">Designation</p>
+                    </div>
+
+                    <div class="owl text-start" role="button">
+                        <img class="item object-fit-cover img-hover" height="350"
+                            src="https://themewagon.github.io/venus-nextjs/images/portfolio/panda-logo.png" alt="">
+                        <h4 class="fs-4 fw-bold mt-4">Summit Partners</h4>
+                        <p class="fs-5 text-secondary">Designation</p>
+                    </div>
+
+                </div>
+
+
+
+
+
+    </section>
+
+    <!-- banner section -->
+    <section class="py-5 text-white bg-d-blue">
+        <div class="container py-5 text-center">
+
+            <img src="https://themewagon.github.io/venus-nextjs/images/testimonial/vector-smart.png"
+                alt="Testimonial Illustration" class="img-fluid mb-5" style="max-width:350px;">
+
+            <p class="fs-5 mb-5 mt-4 " style="margin: 0 190px 0 ;">
+                Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi
+                ut aliquip ex ea commodo consequat.
+            </p>
+
+            <h4 class="fw-bold fs-5 mt-5 pt-5 text-primary mb-1">Jonathan Diesel</h4>
+            <small class="s-grey">Happy Customer, Apple inc</small>
+
+        </div>
+    </section>
+
+
+    <!-- Blog section -->
+    <section class="bg-d-blue2 text-white">
+        <div class="container py-5">
+            <div class="d-flex justify-content-between align-items-center mb-4 mt-4 ">
+                <h2 class="fw-bold fs-1" data-aos="fade-right" data-aos-duration="1000">Latest blog & news</h2>
+                <a href="#" class="text-white text-decoration-none fw-semibold fs-6" style="color: rgb(0, 89, 255);"
+                    data-aos="fade-left" data-aos-duration="1000">View More →</a>
+            </div>
+            <div class="row g-5">
+                <div class="col-lg-4  " data-aos="fade-up" data-aos-duration="500">
+                    <div class="rounded-4 overflow-hidden position-relative img-hover">
+                        <img src="https://themewagon.github.io/venus-nextjs//images/blog/blog_1.png"
+                            class="img-hover w-100">
+                        <span class="badge bg-primary position-absolute top-0 start-0 m-3 px-3 py-2">Pricing</span>
+                    </div>
+                    <h4 class="fw-bold mt-4 fs-5">Business from the brink of ruin by optimizing our website....</h4>
+                    <p class="text-white mt-3 mb-0 fs-11">08 Nov 2024</p>
+                </div>
+                <div class="col-lg-4 " data-aos="fade-up" data-aos-duration="1000">
+                    <div class="rounded-4 overflow-hidden position-relative img-hover" style="background:#0a1b33;">
+                        <img src="https://themewagon.github.io/venus-nextjs//images/blog/blog_2.jpg" class=" w-100">
+                        <span class="badge bg-primary position-absolute top-0 start-0 m-3 px-3 py-2">Pricing</span>
+                    </div>
+                    <h4 class="fw-bold mt-4 fs-5">The work is top-notch and I consistently outrank all my...</h4>
+                    <p class="text-white mt-3 mb-0 fs-11">08 Nov 2024</p>
+                </div>
+                <div class="col-lg-4 " data-aos="fade-up" data-aos-duration="1500">
+                    <div class="rounded-4 overflow-hidden position-relative img-hover" style="background:#0a1b33;">
+                        <img src="https://themewagon.github.io/venus-nextjs//images/blog/blog_3.png" class=" w-100">
+                        <span class="badge bg-primary position-absolute top-0 start-0 m-3 px-3 py-2">Pricing</span>
+                    </div>
+                    <h4 class="fw-bold mt-4 fs-5">Grow my business through organic search and marketing...</h4>
+                    <p class="text-white mt-3 mb-0 fs-11">08 Nov 2024</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="py-5 bg-d-blue text-white">
+        <div class="container py-5">
+            <div class="row g-5">
+
+                <!-- Left side -->
+                <div class="col-lg-7 mb-5" data-aos="fade-left" data-aos-duration="1000">
+                    <div class="d-flex align-items-center mb-2">
+                        <span class="dot rounded-circle me-2"
+                            style="width:11px; height:11px; display:inline-block;"></span>
+                        <small class="text-light">build everything</small>
+                    </div>
+
+                    <h2 class="fw-bold mb-5 mt-5 fs-1">
+                        Let’s discuss about your project <br>
+                        and take it the next level.
+                    </h2>
+                    <div class="row mb-4">
+
+
+                        <div class="mb-3 col-md-6">
+                            <h6 class="text-secondary mb-1 fs-5">Phone</h6>
+                            <p class="fw-semibold text-white mb-0 fs-6">+323-25-8964</p>
+                        </div>
+
+                        <div class="mb-3 col-md-6">
+                            <h6 class="text-secondary mb-1 fs-5">Email</h6>
+                            <p class="fw-semibold text-white mb-0 fs-6">me@landingpro.com</p>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <h6 class="text-secondary mb-1 fs-5">Location</h6>
+                        <p class="fw-semibold text-white mb-0 fs-6">Mark Avenue, Dalls Road, New York</p>
+                    </div>
+
+                    <hr class="border-secondary my-4 ">
+
+                    <p class="text-secondary mb-2 fw-bold fs-6 mt-5 mb-4">Trusted by</p>
+
+                    <div class="d-flex align-items-center flex-wrap gap-5">
+                        <img src="https://themewagon.github.io/venus-nextjs/images/contact/google-pay.png" height="20"
+                            alt="Google Pay">
+                        <img src="https://themewagon.github.io/venus-nextjs/images/contact/play-juction.png" height="20"
+                            alt="Play Junction">
+                        <img src="https://themewagon.github.io/venus-nextjs/images/contact/stripe.png" height="20"
+                            alt="Stripe">
+                        <img src="https://themewagon.github.io/venus-nextjs/images/contact/wise.png" height="20"
+                            alt="Wise">
+                    </div>
+                </div>
+
+                <!-- Right side form -->
+                <div class="col-lg-5" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="p-5 rounded-4 shadow-lg bg-d-blue2">
+                        <h3 class="fw-bold mb-4 text-white">Start the project</h3>
+
+                        <form>
+                            <div class="row g-3">
+
+                                <div class="col-md-6">
+                                    <input type="text" placeholder="First name"
+                                        class="form-control text-white bg-transparent border-secondary rounded-3 py-3 px-3">
+                                </div>
+
+                                <div class="col-md-6">
+                                    <input type="text" placeholder="Last name"
+                                        class="form-control text-white bg-transparent border-secondary rounded-3 py-3 px-3">
+                                </div>
+
+                                <div class="col-12">
+                                    <input type="email" placeholder="youremail@website.com"
+                                        class="form-control text-white bg-transparent border-secondary rounded-3 py-3 px-3">
+                                </div>
+
+                                <div class="col-12">
+                                    <input type="text" placeholder="Country"
+                                        class="form-control text-white bg-transparent border-secondary rounded-3 py-3 px-3">
+                                </div>
+
+                                <div class="col-12">
+                                    <textarea rows="5" placeholder="Let us know about your project"
+                                        class="form-control text-white bg-transparent border-secondary rounded-3 py-3 px-3"></textarea>
+                                </div>
+
+                                <div class="col-12 d-flex gap-2 align-items-start">
+                                    <input type="checkbox" class="form-check-input mt-1">
+                                    <label class="text-secondary small">
+                                        I have read and acknowledge the
+                                        <a href="#" class="text-primary text-decoration-none">Terms and Conditions</a>
+                                    </label>
+                                </div>
+
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-primary w-100 py-3 fs-5 rounded-3">
+                                        Submit Inquiry
+                                    </button>
+                                </div>
+
+                            </div>
+                        </form>
+
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+
+        </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="bg-d-blue2 text-white border-top border-secondary">
+        <div class="container">
+            <div class="row g-5">
+
+                <!-- Left Column -->
+                <div class="col-lg-4 text-center text-lg-start  pt-5 pb-5 border-left">
+                    <img src="https://themewagon.github.io/venus-nextjs/images/logo/logo-white.svg" width="130"
+                        class="mb-4" alt="Logo">
+                    <h2 class="fw-bold mb-4 fs-1" style=" line-height:1.2;">Ready to get started?</h2>
+                    <a href="#" class="btn btn-primary px-4 py-2">Get Started</a>
+                </div>
+
+                <!-- Middil Column -->
+                <div class="col-lg-4 text-center text-lg-start border-lg-end border-secondary pt-5 pb-5 border-left">
+                    <h5 class="fw-bold mb-3">Support</h5>
+
+                    <div class="mb-3">
+                        <p class="mb-1 fw-bold">Phone</p>
+                        <a href="tel:+(690)25600020" class="text-white-50 text-decoration-none fs-5">+(690) 2560
+                            0020</a>
+                    </div>
+
+                    <div class="mb-4">
+                        <p class="mb-1 fw-bold">Email</p>
+                        <a href="mailto:info@Venus.com"
+                            class="text-white-50 text-decoration-none fs-5">info@Venus.com</a>
+                    </div>
+
+                    <div class="d-flex gap-3 mt-4 justify-content-center justify-content-lg-start">
+                        <a href="#" class="text-white-50"><i class="bi bi-facebook fs-3"></i></a>
+                        <a href="#" class="text-white-50"><i class="bi bi-twitter fs-3"></i></a>
+                        <a href="#" class="text-white-50"><i class="bi bi-linkedin fs-3"></i></a>
+                    </div>
+                </div>
+
+                <!-- Last column -->
+                <div class="col-lg-4 text-center text-lg-start pt-5 pb-5 border-right">
+                    <h4 class="fw-bold mb-3">Subscribe newsletter</h4>
+                    <p class="text-white-50 mb-4">To be updated with all the latest trends and product</p>
+
+                    <form class="d-flex rounded overflow-hidden mx-auto mx-lg-0" style="max-width:350px;">
+                        <input type="email" class="form-control p-3 border-0" style="background-color: #102d47; "
+                            placeholder="Email*">
+                        <button class="btn btn-primary px-4" type="submit">Subscribe</button>
+                    </form>
+                </div>
+
+            </div>
+
+            <!-- Footer bottom -->
+            <div class="text-center pt-4 pb-4 border-top border-secondary">
+                <ul class="list-inline mb-3">
+                    <li class="list-inline-item mx-2"><a href="#" class="text-white-50 text-decoration-none">About</a>
+                    </li>
+                    <li class="list-inline-item mx-2"><a href="#"
+                            class="text-white-50 text-decoration-none">Services</a></li>
+                    <li class="list-inline-item mx-2"><a href="#"
+                            class="text-white-50 text-decoration-none">Portfolio</a></li>
+                    <li class="list-inline-item mx-2"><a href="#" class="text-white-50 text-decoration-none">Blog</a>
+                    </li>
+                    <li class="list-inline-item mx-2"><a href="#" class="text-white-50 text-decoration-none">Contact</a>
+                    </li>
+                </ul>
+
+                <p class="text-white-50 mb-0">© All rights reserved. Made by <a href="https://getnextjstemplates.com/"
+                        class="text-primary text-decoration-none" target="_blank">GetNextJs Templates</a> • Distributed
+                    by <a href="https://themewagon.com/" class="text-primary text-decoration-none"
+                        target="_blank">ThemeWagon</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- bottom right corner button -->
+    <span class="d-flex gap-3 align-items-center position-fixed bottom-0 end-0 p-4 z-100">
+
+        <a href="#" class="btn btn-primary px-4 py-2 fw-semibold rounded-3"
+            style="font-size:13px; background:#2E6BFF; border:none;">
+            Get This Template
+        </a>
+
+
+        <button class="border-0 rounded-3 d-flex justify-content-center align-items-center topBtn "
+            onclick="scrollToTop()" style="width:40px; height:40px; background:#0D223F;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="18 15 12 9 6 15"></polyline>
+            </svg>
+        </button>
+
+    </span>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <script src="./script.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
